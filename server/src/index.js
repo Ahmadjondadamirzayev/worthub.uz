@@ -1,20 +1,13 @@
-const cors = require('cors');
+/** Local development / production Node entry point. Vercel uses api/index.js instead. */
+const config = require('./config');
+const { ready } = require('./db');
+const app = require('./app');
 
-const allowedOrigins = [
-  'https://worthub-uz.onrender.com',
-  'https://worthub-uz.ahmadjondadamirzayev6.workers.dev',
-  'http://localhost:5173',
-  'http://localhost:3000',
-];
-
-app.use(
-  cors({
-    origin(origin, callback) {
-      if (!origin || allowedOrigins.includes(origin)) {
-        return callback(null, true);
-      }
-      return callback(new Error('Not allowed by CORS'));
-    },
-    credentials: true,
-  })
-);
+ready.then(() => {
+  app.listen(config.port, '0.0.0.0', () => {
+    console.log(`API ready on http://localhost:${config.port}`);
+  });
+}).catch((error) => {
+  console.error('Startup failed:', error);
+  process.exit(1);
+});
