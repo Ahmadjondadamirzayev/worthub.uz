@@ -3,7 +3,7 @@
   "name": "worthub-uz",
   "compatibility_date": "2026-12-03",
   "assets": {
-    "directory": "./dist",
+   "directory": "./client/dist"
     "not_found_handling": "single-page-application"
   },
   "observability": {
