@@ -140,4 +140,19 @@ app.use((req, res, next) => {
 });
 
 if (fs.existsSync(distDir)) {
-  app.use(express.static(distDir, { index: false, maxAge: '1h'
+  app.use(express.static(distDir, { index: false, maxAge: '1h' }));
+  app.get('*', (req, res, next) => {
+    if (req.path.startsWith('/api/')) return res.status(404).json({ error: t('validation.notFound') });
+    return serveSpa(req, res, adminLikePath.test(req.path) && !isSecretPath(req.path) ? 404 : 200, next);
+  });
+} else {
+  app.use('/api', (_req, res) => res.status(404).json({ error: t('validation.notFound') }));
+}
+
+app.use((error, _req, res, _next) => {
+  if (error.status && error.message) return res.status(error.status).json({ error: error.message });
+  console.error('[api-error]', error);
+  return res.status(500).json({ error: t('notify.saveError') });
+});
+
+module.exports = app;
