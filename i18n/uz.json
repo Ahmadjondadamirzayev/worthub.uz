@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "lang": "uz",
+    "siteName": "Worthub",
+    "defaultTitle": "Worthub — Nemis–o‘zbek lug‘ati va so‘z o‘rganish platformasi",
+    "defaultDescription": "Nemis–o‘zbek lug‘ati, 10 ta o‘yin, takrorlash tizimi va kunlik so‘zlar. Worthub bilan nemis tilini oson o‘rganing.",
+    "ogDescription": "Lug‘at, o‘yinlar va aqlli takrorlash — hammasi bir joyda. worthub.uz",
+    "ogImage": "/og-image.svg",
+    "ogLocale": "uz_UZ",
+    "twitterCard": "summary_large_image",
+    "homeTitle": "Worthub — nemis tilini so‘z bo‘yi-bo‘yi o‘zlashtiring",
+    "dictionaryTitle": "Lug‘at — Worthub",
+    "gamesTitle": "O‘yinlar — Worthub",
+    "levelsTitle": "Darajalar — Worthub",
+    "notFoundTitle": "Sahifa topilmadi — Worthub"
+  },
+  "nav": {
+    "home": "Bosh sahifa",
+    "dictionary": "Lug‘at",
+    "levels": "Darajalar",
+    "games": "O‘yinlar",
+    "review": "Takrorlash",
+    "profile": "Profil",
+    "app": "Ilova",
+    "login": "Kirish",
+    "logout": "Chiqish",
+    "skipToContent": "Asosiy mazmunga o‘tish"
+  },
+  "actions": {
+    "start": "Boshlash",
+    "install": "O‘rnatish",
+    "save": "Saqlash",
+    "cancel": "Bekor qilish",
+    "delete": "O‘chirish",
+    "edit": "Tahrirlash",
+    "close": "Yopish",
+    "play": "O‘ynash",
+    "review": "Takrorlash"
+  },
+  "words": {
+    "noun": "Ot",
+    "verb": "Fe’l",
+    "adjective": "Sifat",
+    "phrase": "Ibora",
+    "other": "Boshqa"
+  }
+}

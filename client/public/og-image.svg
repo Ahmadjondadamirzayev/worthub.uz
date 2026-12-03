@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#171a17"/>
+  <circle cx="1060" cy="60" r="260" fill="none" stroke="#3d423e" stroke-width="2" stroke-dasharray="8 10"/>
+  <rect x="70" y="70" width="72" height="72" rx="18" fill="#ff5533"/>
+  <text x="106" y="124" font-family="Arial, sans-serif" font-size="46" font-weight="bold" fill="#171a17" text-anchor="middle">W</text>
+  <text x="170" y="126" font-family="Arial, sans-serif" font-size="48" font-weight="bold" fill="#f6f3ea">Worthub</text>
+  <text x="70" y="280" font-family="Arial, sans-serif" font-size="78" font-weight="bold" fill="#f6f3ea">Nemis tilini</text>
+  <text x="70" y="380" font-family="Arial, sans-serif" font-size="78" font-weight="bold" fill="#ff5533">so‘z bo‘yi-bo‘yi</text>
+  <text x="70" y="480" font-family="Arial, sans-serif" font-size="78" font-weight="bold" fill="#f6f3ea">o‘zlashtiring.</text>
+  <text x="72" y="560" font-family="Arial, sans-serif" font-size="28" fill="#9aa399">worthub.uz · Lug‘at · O‘yinlar · Takrorlash</text>
+</svg>

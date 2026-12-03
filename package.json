@@ -1,0 +1,25 @@
+{
+  "name": "worthub",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Worthub — nemis–o‘zbek lug‘ati va so‘z o‘rganish platformasi (worthub.uz).",
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev": "concurrently -k -n WEB,API -c cyan,magenta \"npm run dev --workspace client\" \"npm run dev --workspace server\"",
+    "dev:client": "npm run dev --workspace client",
+    "dev:server": "npm run dev --workspace server",
+    "build": "npm run build --workspace client",
+    "start": "npm run start --workspace server",
+    "seed": "npm run seed --workspace server",
+    "check": "node server/src/seed.js --check"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Worthub — Nemis–o‘zbek lug‘ati",
+  "short_name": "Worthub",
+  "description": "Nemis tilini o‘yinlar, lug‘at va aqlli takrorlash bilan o‘rganing.",
+  "lang": "uz",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f6f3ea",
+  "theme_color": "#171a17",
+  "categories": ["education", "reference"],
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Lug‘at", "short_name": "Lug‘at", "url": "/lugat", "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }] },
+    { "name": "O‘yinlar", "short_name": "O‘yinlar", "url": "/oyinlar", "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }] }
+  ]
+}
