@@ -113,7 +113,14 @@ function getIndexHtml() {
   return cachedIndex;
 }
 
-const isSecretPath = (p) => p === config.adminPath || p.startsWith(`${config.adminPath}/`);
+const normalizedAdminPath = config.adminPath?.startsWith('/')
+  ? config.adminPath
+  : `/${config.adminPath || ''}`;
+
+const isSecretPath = (p) =>
+  Boolean(normalizedAdminPath && normalizedAdminPath !== '/') &&
+  (p === normalizedAdminPath || p.startsWith(`${normalizedAdminPath}/`));
+
 const adminLikePath = /^\/(admin|administrator|administratorpanel|adminpanel|wp-admin|dashboard|panel|secret|manage|control)(?:[-/]|$)/i;
 
 async function serveSpa(req, res, status = 200, next) {
@@ -146,13 +153,3 @@ if (fs.existsSync(distDir)) {
     return serveSpa(req, res, adminLikePath.test(req.path) && !isSecretPath(req.path) ? 404 : 200, next);
   });
 } else {
-  app.use('/api', (_req, res) => res.status(404).json({ error: t('validation.notFound') }));
-}
-
-app.use((error, _req, res, _next) => {
-  if (error.status && error.message) return res.status(error.status).json({ error: error.message });
-  console.error('[api-error]', error);
-  return res.status(500).json({ error: t('notify.saveError') });
-});
-
-module.exports = app;
